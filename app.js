@@ -76,7 +76,6 @@ if(!a)return[0,'Selecciona una agencia.'];
 const parsed=new Date(r.date+'T12:00:00Z');
 if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||!Number.isFinite(parsed.getTime())||parsed.toISOString().slice(0,10)!==r.date||r.period!==r.date.slice(0,7))return[0,'Ingresa una fecha válida; el periodo debe corresponder al mes del inventario.'];
 if(!USERS.some(u=>u.id===r.auditor&&u.role==='Auditor'))return[0,'Selecciona un auditor habilitado para agencias.'];
-if(storeData.records.some(x=>x.id!==r.id&&x.agency===r.agency&&x.period===r.period))return[0,'Ya existe un registro para esta agencia y mes. Abre el registro existente desde Registros.'];
 if(upTo<1)return null;
 for(const [k,label]of [['stock','Valor total de stock'],['short','Valor del faltante'],['over','Valor del sobrante'],['debt','Deuda por recaudación'],['coi','Diferencias por ingresos de pedidos en COI']])
 if(!(k==='coi'?validSignedMoney(r[k]):validMoney(r[k])))

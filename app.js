@@ -16,7 +16,7 @@ const USERS=[{"id":"AUD-001","name":"Isaac Anduiz Huanca Cordova","email":"isaac
 {"id":"AUD-017","name":"Wendy Guzman","email":"Wendiy@hotmail.com","role":"Auditor","city":"Santa Cruz"},
 {"id":"AUD-018","name":"Maria Jesus","email":"Maje@hotmail.com","role":"Auditor","city":"Santa Cruz"},
              
-             {"id":"AUD-019","name":"Claudia Takaesu","email":"","role":"Auditor","city":""},
+             {"id":"AUD-019","name":"Claudia Lucas Diez","email":"","role":"Auditor","city":""},
              {"id":"AUD-021","name":"Soledad Condori","email":"","role":"Auditor","city":""},
 {"id":"AUD-020","name":"Usuario Generico","email":"","role":"Auditor","city":""},
 {"id":"SUP-PAOLA","name":"Paola Condori","email":"","role":"Supervisora","city":""}];
